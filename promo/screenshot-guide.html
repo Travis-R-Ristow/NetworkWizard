@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #1e1e1e;
+      color: #d4d4d4;
+      padding: 40px;
+      font-size: 14px;
+    }
+    h1 { font-size: 20px; margin-bottom: 24px; }
+    h2 { font-size: 16px; margin: 24px 0 12px; color: #8ab4f8; }
+    .instructions {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .step {
+      background: #252526;
+      border: 1px solid #3c3c3c;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+    }
+    .step strong { color: #fff; }
+    code {
+      background: #333;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-size: 13px;
+    }
+    .shots { margin-top: 20px; }
+    .shot {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      background: #252526;
+      border: 1px solid #3c3c3c;
+      border-radius: 6px;
+      padding: 14px 20px;
+      margin-bottom: 10px;
+    }
+    .shot-num {
+      background: #007acc;
+      color: #fff;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .shot-desc strong { color: #fff; display: block; margin-bottom: 2px; }
+    .shot-desc p { color: #9d9d9d; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="instructions">
+    <h1>Chrome Web Store Screenshot Guide</h1>
+
+    <h2>Setup — get the exact 1280x800 size</h2>
+    <div class="step">
+      <strong>Option A: Resize your browser window</strong><br>
+      Open DevTools console on any page and run:<br>
+      <code>window.resizeTo(1280, 800)</code><br>
+      Then take a full-window screenshot with <code>⌘ Shift 4</code> → <code>Space</code> → click the window.
+    </div>
+    <div class="step">
+      <strong>Option B: Use DevTools device mode</strong><br>
+      In DevTools → toggle device toolbar (⌘ Shift M) → set to 1280 × 800 → screenshot from the device toolbar menu (⋮).
+    </div>
+    <div class="step">
+      <strong>Option C: DevTools screenshot command</strong><br>
+      In DevTools → <code>⌘ Shift P</code> → type "screenshot" → "Capture full size screenshot".<br>
+      Crop to 1280x800 afterward.
+    </div>
+
+    <h2>The 5 screenshots to capture</h2>
+    <div class="shots">
+      <div class="shot">
+        <div class="shot-num">1</div>
+        <div class="shot-desc">
+          <strong>Network tab with captured calls</strong>
+          <p>Browse a site with API calls so the table is populated. Show a mix of REST and GQL calls with different status codes. This is the hero screenshot — first thing users see.</p>
+        </div>
+      </div>
+      <div class="shot">
+        <div class="shot-num">2</div>
+        <div class="shot-desc">
+          <strong>Override expanded with JSON editor</strong>
+          <p>Expand an override showing the response body JSON editor with some realistic data. Shows the power feature.</p>
+        </div>
+      </div>
+      <div class="shot">
+        <div class="shot-num">3</div>
+        <div class="shot-desc">
+          <strong>Blocked calls tab</strong>
+          <p>Switch to the Blocked tab with a few blocked calls showing. Mix of global and site-scoped rules.</p>
+        </div>
+      </div>
+      <div class="shot">
+        <div class="shot-num">4</div>
+        <div class="shot-desc">
+          <strong>Delays tab with active delays</strong>
+          <p>Show the Delays tab with a couple of delay rules. Demonstrates the timeout/loading state testing feature.</p>
+        </div>
+      </div>
+      <div class="shot">
+        <div class="shot-num">5</div>
+        <div class="shot-desc">
+          <strong>Search & filter in action</strong>
+          <p>Back on Network tab with a search query filtering results. Show the method filter chips active too. Demonstrates the advanced query syntax.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2>Promo tile (440x280)</h2>
+    <div class="step">
+      Open <code>promo/tile-440x280.html</code> in Chrome.<br>
+      Use DevTools device mode set to exactly <strong>440 × 280</strong>.<br>
+      <code>⌘ Shift P</code> → "Capture screenshot" → saves at exact dimensions.
+    </div>
+  </div>
+</body>
+</html>

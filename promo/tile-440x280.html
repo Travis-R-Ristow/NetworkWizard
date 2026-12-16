@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 440px;
+      height: 280px;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #1a1a2e;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .tile {
+      text-align: center;
+      padding: 0 32px;
+    }
+
+    .icon-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .icon {
+      width: 56px;
+      height: 56px;
+    }
+
+    .title {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 10px;
+      background: linear-gradient(135deg, #fff 0%, #a0d2ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .tagline {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    .pills {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 100px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .pill-capture {
+      background: rgba(0, 122, 204, 0.25);
+      color: #60b0ff;
+      border: 1px solid rgba(0, 122, 204, 0.4);
+    }
+
+    .pill-override {
+      background: rgba(232, 121, 249, 0.2);
+      color: #e090f5;
+      border: 1px solid rgba(232, 121, 249, 0.35);
+    }
+
+    .pill-block {
+      background: rgba(248, 113, 113, 0.2);
+      color: #f99;
+      border: 1px solid rgba(248, 113, 113, 0.35);
+    }
+
+    .pill-delay {
+      background: rgba(251, 191, 36, 0.2);
+      color: #fcd068;
+      border: 1px solid rgba(251, 191, 36, 0.35);
+    }
+
+    .glow {
+      position: fixed;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.15;
+      pointer-events: none;
+    }
+
+    .glow-1 {
+      top: -60px;
+      right: -40px;
+      background: #007acc;
+    }
+
+    .glow-2 {
+      bottom: -60px;
+      left: -40px;
+      background: #e879f9;
+    }
+  </style>
+</head>
+<body>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+  <div class="tile">
+    <div class="icon-row">
+      <img src="../icons/icon128.png" class="icon" alt="">
+    </div>
+    <div class="title">NetworkWizard</div>
+    <div class="tagline">Intercept, override &amp; debug network calls<br>right from Chrome DevTools</div>
+    <div class="pills">
+      <span class="pill pill-capture">Capture</span>
+      <span class="pill pill-override">Override</span>
+      <span class="pill pill-block">Block</span>
+      <span class="pill pill-delay">Delay</span>
+    </div>
+  </div>
+</body>
+</html>
