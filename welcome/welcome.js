@@ -17,9 +17,5 @@ const SHORTCUTS = {
 
 document.getElementById('shortcutKey').textContent = SHORTCUTS[getPlatform()];
 
-const extensionId = chrome.runtime.id;
 document.getElementById('reviewLink').href =
-  `https://chromewebstore.google.com/detail/${extensionId}/reviews`;
-
-document.getElementById('feedbackLink').href =
-  `https://chromewebstore.google.com/detail/${extensionId}/support`;
+  `https://chromewebstore.google.com/detail/${chrome.runtime.id}/reviews`;
