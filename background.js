@@ -1,3 +1,9 @@
+chrome.runtime.onInstalled.addListener((details) => {
+  if (details.reason === 'install') {
+    chrome.tabs.create({ url: chrome.runtime.getURL('welcome/welcome.html') });
+  }
+});
+
 const MAX_BUFFERED_MESSAGES = 500;
 const MAX_BUFFERED_TABS = 25;
 

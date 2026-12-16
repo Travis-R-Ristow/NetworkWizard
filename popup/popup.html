@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="popup-header">
+      <img src="../icons/icon48.png" class="popup-logo" alt="">
+      <h1>NetworkWizard</h1>
+    </div>
+
+    <div id="statusRestricted" class="status-card status-restricted hidden">
+      <div class="status-icon">⚠</div>
+      <div class="status-text">
+        <strong>Can't run on this page</strong>
+        <p>Chrome blocks extensions on internal pages like <code>chrome://</code>, <code>chrome-extension://</code>, and the Web Store.</p>
+        <p>Navigate to any regular website to use NetworkWizard.</p>
+      </div>
+    </div>
+
+    <div id="statusReady" class="status-card status-ready hidden">
+      <div class="status-icon">✓</div>
+      <div class="status-text">
+        <strong>Ready on this page</strong>
+        <p>Open DevTools and select the <span class="tab-highlight">NetworkWizard</span> tab.</p>
+      </div>
+    </div>
+
+    <div class="shortcut-row">
+      <span class="shortcut-label">Open DevTools</span>
+      <kbd id="shortcutKey"></kbd>
+    </div>
+
+    <div class="steps">
+      <div class="step"><span class="step-num">1</span> Press <kbd id="shortcutInline"></kbd> to open DevTools</div>
+      <div class="step"><span class="step-num">2</span> Find the <span class="tab-highlight">NetworkWizard</span> tab in the top bar</div>
+      <div class="step"><span class="step-num">3</span> Start capturing and overriding network calls</div>
+    </div>
+
+    <div class="popup-footer">
+      <a href="#" id="welcomeLink" class="footer-link">Getting started guide</a>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
